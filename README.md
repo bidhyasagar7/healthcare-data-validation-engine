@@ -1,6 +1,6 @@
 # Enterprise Healthcare Data Validation Engine
 
-[![CI](https://github.com/bidhyasagar7/healthcare-data-validation-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/bidhyasagar7/healthcare-data-validation-engine/actions/workflows/ci.yml)
+
 
 An independent enterprise-style healthcare data processing platform demonstrating asynchronous batch processing, configurable business validation, duplicate detection, exception management, role-based security and operational audit tracking.
 
